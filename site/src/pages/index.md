@@ -14,19 +14,6 @@ This library was built to support and inspire the incorporation of performance t
 ![Nuget](https://img.shields.io/nuget/dt/Sailfish)
 [![codecov](https://codecov.io/gh/paulegradie/Sailfish/graph/badge.svg?token=UN17VRVD0N)](https://codecov.io/gh/paulegradie/Sailfish)
 
-## What's New
-
-{% callout title="New: Environment Health Check" type="note" %}
-Quickly validates your benchmarking environment and emits a 0–100 health score with actionable recommendations. Now appears in INF/DBG logs and appended to each test’s Output window.
-[Learn more →](/docs/1/environment-health)
-{% /callout %}
-
-
-{% callout title="New: Adaptive Sampling" type="note" %}
-Sailfish can now automatically stop sampling when results are statistically stable. Cut CI time while preserving rigor.
-[Learn more →](/docs/1/adaptive-sampling)
-{% /callout %}
-
 {% quick-links %}
 {% quick-link title="Getting Started" description="Install and run your first test" icon="book-open" href="/docs/0/getting-started" /%}
 {% quick-link title="Quick Start" description="Copy-paste minimal setup" icon="zap" href="/docs/0/quick-start" /%}
