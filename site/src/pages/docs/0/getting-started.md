@@ -18,7 +18,7 @@ If you don't need a test project, then your application can install the [Sailfis
 You can optionally place your tests in a separate project, which installs the test adapter. When your application's main project depends on the test project, you get access to the Sailfish library.
 
 
-{% callout title="New: Adaptive Sampling" type="note" %}
+{% callout title="Adaptive Sampling" type="note" %}
 You can enable adaptive sampling per class or globally to stop when results are stable.
 [Learn more →](/docs/1/adaptive-sampling)
 {% /callout %}
